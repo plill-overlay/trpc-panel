@@ -1,10 +1,10 @@
 {
-  "name": "@overlay-messaging/trpc-panel",
+  "name": "@buergerplatz/trpc-panel",
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {
-    "test:panel": "yarn && npx nx test --project @overlay-messaging/trpc-panel",
-    "build:panel": "yarn && npx nx build --project @overlay-messaging/trpc-panel",
+    "test:panel": "yarn && npx nx test --project @buergerplatz/trpc-panel",
+    "build:panel": "yarn && npx nx build --project @buergerplatz/trpc-panel",
     "build:test-app": "yarn && npx nx build --project test-trpc-panel",
     "build:docs": "yarn && npx nx build --project docs",
     "cpy:readme": "cp README.MD packages/trpc-panel/README.md",

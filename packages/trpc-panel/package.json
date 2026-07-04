@@ -1,5 +1,5 @@
 {
-  "name": "@overlay-messaging/trpc-panel",
+  "name": "@buergerplatz/trpc-panel",
   "version": "1.0.2",
   "description": "UI for testing tRPC backends",
   "main": "lib/index.js",
